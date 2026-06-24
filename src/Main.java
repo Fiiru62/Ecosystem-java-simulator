@@ -1,10 +1,12 @@
 public class Main {
     public static void main(String[] args) {
+        // En IntelliJ los valores se deben pasar como argumentos. Los valores iniciales de las variables debe ser de -1 para evitar conflictos en las validaciones.
         int w = -1;
         int h = -1;
         int g = -1;
         int s = -1;
         //int n = -1;
+        // El valor inicial de m debe ser "null". Para VSC y pruebas rápidas, se adjunta directamente sobre el código la variable "rnd" o el mapa personalizado si se quiere.
         String m = null;
 
         for (int i = 0; i < args.length; i++) {
